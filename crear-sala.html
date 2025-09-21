@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Crear Sala — Chat Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="crear-sala">
+  <main class="terminal card">
+    <h1 class="brand">Crear Sala Privada</h1>
+    <form id="roomForm" class="form">
+      <label>Nombre de la sala</label>
+      <input id="roomName" type="text" placeholder="Mi sala secreta" required>
+      <button id="createRoomBtn" type="submit">Crear sala</button>
+    </form>
+    <div id="roomMsg" class="msg"></div>
+    <div class="links">
+      <a href="perfil.html">Volver al perfil</a>
+    </div>
+    <button class="theme-toggle" id="themeToggle">Cambiar tema</button>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

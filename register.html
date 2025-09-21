@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Registro — Chat Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+  <main class="terminal card">
+    <h1 class="brand">Registro</h1>
+    <form id="registerForm" class="form">
+      <label>Usuario (debe comenzar con <code>@</code>)</label>
+      <input id="regUsername" type="text" placeholder="@miusuario" required>
+      <label>Email</label>
+      <input id="regEmail" type="email" placeholder="tucorreo@ejemplo.com" required>
+      <label>Contraseña</label>
+      <input id="regPassword" type="password" required>
+      <label>Confirmar contraseña</label>
+      <input id="regPassword2" type="password" required>
+      <button id="registerBtn" type="submit">Registrarme</button>
+    </form>
+    <div class="links">
+      <a href="index.html">Volver al login</a>
+    </div>
+    <div id="registerMsg" class="msg"></div>
+    <button class="theme-toggle" id="themeToggle">Cambiar tema</button>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

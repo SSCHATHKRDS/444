@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chat Global — Chat Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="chat">
+  <main class="terminal card chatbox">
+    <h1 class="brand">Chat Global</h1>
+    <div id="messages" class="messages"></div>
+    <form id="chatForm" class="form-inline">
+      <input id="chatInput" type="text" placeholder="Escribe un mensaje..." required>
+      <button type="submit">Enviar</button>
+    </form>
+    <div class="links">
+      <a href="perfil.html">Volver al perfil</a>
+    </div>
+    <button class="theme-toggle" id="themeToggle">Cambiar tema</button>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

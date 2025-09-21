@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login — Chat Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+  <main class="terminal card">
+    <h1 class="brand">Chat Terminal</h1>
+    <form id="loginForm" class="form">
+      <label>@usuario</label>
+      <input id="loginUsername" type="text" placeholder="@tuusuario" required>
+      <label>Contraseña</label>
+      <input id="loginPassword" type="password" required>
+      <button id="loginBtn" type="submit">Entrar</button>
+    </form>
+    <div class="links">
+      <a href="register.html">Crear cuenta</a> •
+      <a href="chat.html">Chat global (sin entrar)</a>
+    </div>
+    <div id="loginMsg" class="msg"></div>
+    <button class="theme-toggle" id="themeToggle">Cambiar tema</button>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

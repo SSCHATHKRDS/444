@@ -1,0 +1,21 @@
+[debug] [2025-09-21T01:57:17.461Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T01:57:17.466Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\jandr\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-21T01:57:17.467Z] CLI Version:   14.17.0
+[debug] [2025-09-21T01:57:17.467Z] Platform:      win32
+[debug] [2025-09-21T01:57:17.467Z] Node Version:  v22.19.0
+[debug] [2025-09-21T01:57:17.468Z] Time:          Sat Sep 20 2025 18:57:17 GMT-0700 (hora estándar del Pacífico de México)
+[debug] [2025-09-21T01:57:17.468Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-21T01:57:17.476Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-21T01:57:17.477Z] > authorizing via signed-in user (j.andres.c.c.vs@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\jandr\Downloads\chat-terminal-final\444
+

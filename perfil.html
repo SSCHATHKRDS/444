@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Perfil — Chat Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="perfil">
+  <main class="terminal card">
+    <h1 class="brand">Perfil</h1>
+    <div id="profileInfo">
+      <p><strong>Usuario:</strong> <span id="pUsername">-</span></p>
+      <p><strong>Email:</strong> <span id="pEmail">-</span></p>
+      <p><strong>Verificado:</strong> <span id="pVerified">-</span></p>
+    </div>
+    <div class="actions">
+      <a href="crear-sala.html" class="btn">Crear sala privada</a>
+      <a href="chat.html" class="btn">Ir al chat global</a>
+    </div>
+    <button id="logoutBtn" class="danger">Cerrar sesión</button>
+    <div id="profileMsg" class="msg"></div>
+    <button class="theme-toggle" id="themeToggle">Cambiar tema</button>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
